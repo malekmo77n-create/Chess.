@@ -11,6 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o chess-trainer.zip
+      - run: sed -i 's/com.example.chesstrainer/com.malek.chess2/' capacitor.config.json
       - uses: actions/setup-node@v4
         with: {node-version: 20}
       - uses: actions/setup-java@v4
